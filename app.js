@@ -15,4 +15,6 @@ const bukuRoutes = require('./routes/bukuRoutes');
 app.use('/api/buku', bukuRoutes);
 app.listen(PORT, () => {
     console.log(`Server berjalan pada http://localhost:${PORT}`);
+
+throw new Error('Simulasi Bug Produksi');
 });
